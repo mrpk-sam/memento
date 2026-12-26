@@ -1,6 +1,6 @@
 # A tour of Memento
 
-This is what Memento looks like before you install it. Every screenshot is the real app, running with the demo family (the Riveras) that a fresh install starts with, plus some photos.
+Every screenshot is the real app, running with the demo family (the Riveras) that a fresh install starts with, plus some photos.
 
 - [The shelf](#the-shelf)
 - [Reading a book](#reading-a-book)
